@@ -1,0 +1,14 @@
+{
+  "name": "discord-multi-bot",
+  "version": "1.0.0",
+  "description": "بوت ديسكورد متعدد الأنظمة - أنظمة الضريبة، التشفير، والمزادات",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "register": "node src/register.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.3.1"
+  }
+}
